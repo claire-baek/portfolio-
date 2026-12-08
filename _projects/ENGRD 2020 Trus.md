@@ -58,7 +58,8 @@ The self-weight of the aluminum truss members was also incorporated by distribut
 | B, C, D | 3.750 | 0.1072 | 3.8572 |
 | F, I | 0 | 0.0800 | 0.0800 |
 | G, H | 0 | 0.1072 | 0.1072 |
-<img width="1876" height="302" alt="image" src="https://github.com/user-attachments/assets/36084aa4-1b47-40e4-964b-52bd6ed6c4e2" />
+<img width="3960" height="1724" alt="image" src="https://github.com/user-attachments/assets/4ce6d214-1123-40ee-aa39-12e767fabfef" />
+
 
 The total downward load acting on each longitudinal truss, including member self-weight, is approximately 15.803 kN.
 
