@@ -207,3 +207,5 @@ The combined mass of both longitudinal trusses is approximately 163.7 kg, exclud
 A solid aluminum square member with the same outer dimensions would have a cross-sectional area of 3,600 mm². The selected hollow square member has a cross-sectional area of 684 mm², reducing member mass by 81% while satisfying the calculated strength, buckling, and deflection requirements.
 ## Final Engineering Recommendations
 The proposed Warren truss design satisfies the specified strength and deflection requirements under the assumed loading conditions. The two longitudinal trusses have a combined mass of approximately 163.7 kg, a minimum calculated factor of safety of 2.96, and a maximum vertical deflection of 3.69 mm. Hollow aluminum members were selected to reduce structural weight while maintaining sufficient resistance to buckling. Further design considerations would include connection design, lateral stability, and the additional weight of the bridge decking and transverse members.
+
+
