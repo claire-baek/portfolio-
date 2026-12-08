@@ -38,7 +38,7 @@ The triangular configuration provides rigidity while allowing members to experie
 
 ## Dimensioned Engineering Drawings
 
-[INSERT SIDE VIEW AND TOP VIEW DRAWINGS]
+<img width="1612" height="954" alt="image" src="https://github.com/user-attachments/assets/98d8d399-24ef-4d9c-888d-71433f1a2172" />
 
 ## Free-Body Diagram and Loading Analysis
 
@@ -48,7 +48,7 @@ The distributed load was converted into equivalent concentrated forces acting at
 
 The self-weight of the aluminum truss members was also incorporated by distributing half of each member's weight to each of its endpoints.
 
-[INSERT HANDWRITTEN LOADING AND SELF-WEIGHT CALCULATIONS]
+<img width="1906" height="762" alt="image" src="https://github.com/user-attachments/assets/3f553ebd-3cf2-4735-a276-0dc80f61deb3" />
 
 ### Equivalent Joint Loads
 
@@ -58,14 +58,18 @@ The self-weight of the aluminum truss members was also incorporated by distribut
 | B, C, D | 3.750 | 0.1072 | 3.8572 |
 | F, I | 0 | 0.0800 | 0.0800 |
 | G, H | 0 | 0.1072 | 0.1072 |
+<img width="1876" height="302" alt="image" src="https://github.com/user-attachments/assets/36084aa4-1b47-40e4-964b-52bd6ed6c4e2" />
 
 The total downward load acting on each longitudinal truss, including member self-weight, is approximately 15.803 kN.
 
 ### Support Reactions
 
 Due to the symmetric geometry and loading conditions, the vertical support reactions are equal. Since there are no externally applied horizontal loads, the horizontal reaction at A is zero.
+<img width="5316" height="2044" alt="image" src="https://github.com/user-attachments/assets/a3eae000-bfd0-464b-accf-0eaae6df934d" />
 
-[INSERT FREE-BODY DIAGRAM AND SUPPORT REACTION CALCULATIONS]
+Reaction Forces:
+<img width="1428" height="446" alt="image" src="https://github.com/user-attachments/assets/4abb224f-ca4d-43b7-a00f-63041aba739c" />
+
 
 | Support Reaction | Magnitude |
 |---|---:|
@@ -81,7 +85,9 @@ All unknown member forces were initially assumed to act in tension. Positive res
 
 The analysis began at joint A and proceeded through joints F, B, and G. Due to the symmetry of the geometry and applied loading, corresponding members on the opposite half of the truss experience equal axial forces.
 
-[INSERT HANDWRITTEN METHOD OF JOINTS CALCULATIONS]
+<img width="1752" height="2292" alt="image" src="https://github.com/user-attachments/assets/fca804f6-9699-4575-9b49-a2247f202def" />
+
+<img width="864" height="238" alt="image" src="https://github.com/user-attachments/assets/fd8bc519-cbf0-42e8-909b-90f5b7711e2a" />
 
 ### Member-Force Results
 
@@ -130,19 +136,19 @@ Additionally, the flat surfaces of the square tubing facilitate connections betw
 | Cross-sectional area | 684 mm² |
 | Second moment of area | 371,412 mm⁴ |
 
-[INSERT CROSS-SECTION DRAWING AND CALCULATIONS]
+<img width="3944" height="1680" alt="image" src="https://github.com/user-attachments/assets/97064203-0a5d-40cf-a9a0-179683b93e26" />
 
 ## Stress Analysis
 
 The maximum tensile and compressive stresses were calculated using the largest axial forces obtained from the member-force analysis. The calculated stresses were compared against the allowable stress of 120 MPa, determined using the material yield strength and the required factor of safety of 2.0.
 
-[INSERT TENSILE AND COMPRESSIVE STRESS CALCULATIONS]
+<img width="1340" height="984" alt="image" src="https://github.com/user-attachments/assets/04172cb1-9239-4d27-a00c-daff1faf41f1" />
 
 ### Buckling Analysis
 
 Since members under compression can buckle, member GH was analyzed because it experiences the greatest compressive force and has a length of 3 m. Assuming pinned connections and lateral restraint at both endpoints, the critical buckling load was calculated using the equation derived in Lecture 40.
 
-[INSERT BUCKLING CALCULATIONS]
+<img width="1076" height="474" alt="image" src="https://github.com/user-attachments/assets/ef1536a3-294c-469a-9a3b-57b65dad5e10" />
 
 ### Factor of Safety Verification
 
@@ -160,7 +166,9 @@ The unit-load method, also known as the virtual work method, was used to determi
 
 A hypothetical downward load of 1 kN was applied at joint C in a separate virtual loading case. Due to symmetry, the resulting vertical support reactions were 0.5 kN each. The method of joints was then used to determine the virtual member forces.
 
-[INSERT VIRTUAL LOADING DIAGRAM AND CALCULATIONS]
+<img width="1268" height="966" alt="image" src="https://github.com/user-attachments/assets/fbc28664-33b3-46ec-a706-c0aba15efbc7" />
+<img width="1366" height="694" alt="image" src="https://github.com/user-attachments/assets/2cb28f03-b6eb-4956-900f-328de8b3fa1d" />
+
 
 ### Virtual Work Analysis
 
@@ -180,20 +188,18 @@ The actual member forces were obtained from the previous member-force analysis, 
 
 Unrounded member forces were retained for the calculations.
 
-[INSERT FINAL VERTICAL DEFLECTION CALCULATION]
+<img width="1370" height="932" alt="image" src="https://github.com/user-attachments/assets/8090b662-7408-4ced-b982-31e97eb8f0d0" />
 
-[INSERT FBD]
-A virtual downward load of 1 kN was applied at joint C to determine the vertical displacement at midspan using the unit-load method. Due to symmetry, the resulting vertical support reactions at A and E are each 0.5 kN.
 
 The calculated maximum vertical deflection at joint C is 3.69 mm, which is below the maximum allowable vertical deflection of 25 mm. Therefore, the proposed truss satisfies the specified deflection requirement.
 
-##Total Structural Mass Calculation##
+## Total Structural Mass Calculation
 The total mass of the two longitudinal trusses was calculated using the density of 6061-T6 aluminum, the cross-sectional area, and the combined length of all truss members.
 
 Each truss consists of seven horizontal members and eight diagonal members.
-[INSERT PIC] 
+<img width="1144" height="404" alt="image" src="https://github.com/user-attachments/assets/dfc8e655-9f01-42e8-bb5e-9dcb41194208" />
 
 The combined mass of both longitudinal trusses is approximately 163.7 kg, excluding the decking, transverse crossbeams, and connection hardware.
 
-##Final Engineering Recommendations##
+## Final Engineering Recommendations
 The proposed Warren truss design satisfies the specified strength and deflection requirements under the assumed loading conditions. The two longitudinal trusses have a combined mass of approximately 163.7 kg, a minimum calculated factor of safety of 2.96, and a maximum vertical deflection of 3.69 mm. Hollow aluminum members were selected to reduce structural weight while maintaining sufficient resistance to buckling. Further design considerations would include connection design, lateral stability, and the additional weight of the bridge decking and transverse members.
