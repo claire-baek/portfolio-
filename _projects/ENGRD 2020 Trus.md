@@ -182,6 +182,9 @@ Unrounded member forces were retained for the calculations.
 
 [INSERT FINAL VERTICAL DEFLECTION CALCULATION]
 
+[INSERT FBD]
+A virtual downward load of 1 kN was applied at joint C to determine the vertical displacement at midspan using the unit-load method. Due to symmetry, the resulting vertical support reactions at A and E are each 0.5 kN.
+
 The calculated maximum vertical deflection at joint C is 3.69 mm, which is below the maximum allowable vertical deflection of 25 mm. Therefore, the proposed truss satisfies the specified deflection requirement.
 
 ##Total Structural Mass Calculation##
@@ -189,3 +192,8 @@ The total mass of the two longitudinal trusses was calculated using the density 
 
 Each truss consists of seven horizontal members and eight diagonal members.
 [INSERT PIC] 
+
+The combined mass of both longitudinal trusses is approximately 163.7 kg, excluding the decking, transverse crossbeams, and connection hardware.
+
+##Final Engineering Recommendations##
+The proposed Warren truss design satisfies the specified strength and deflection requirements under the assumed loading conditions. The two longitudinal trusses have a combined mass of approximately 163.7 kg, a minimum calculated factor of safety of 2.96, and a maximum vertical deflection of 3.69 mm. Hollow aluminum members were selected to reduce structural weight while maintaining sufficient resistance to buckling. Further design considerations would include connection design, lateral stability, and the additional weight of the bridge decking and transverse members.
