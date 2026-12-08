@@ -48,7 +48,7 @@ The distributed load was converted into equivalent concentrated forces acting at
 
 The self-weight of the aluminum truss members was also incorporated by distributing half of each member's weight to each of its endpoints.
 
-<img width="1906" height="762" alt="image" src="https://github.com/user-attachments/assets/3f553ebd-3cf2-4735-a276-0dc80f61deb3" />
+<img width="4004" height="1652" alt="image" src="https://github.com/user-attachments/assets/bb3159a9-3a8a-47d9-be5c-145adcf53067" />
 
 ### Equivalent Joint Loads
 
@@ -58,7 +58,7 @@ The self-weight of the aluminum truss members was also incorporated by distribut
 | B, C, D | 3.750 | 0.1072 | 3.8572 |
 | F, I | 0 | 0.0800 | 0.0800 |
 | G, H | 0 | 0.1072 | 0.1072 |
-<img width="3960" height="1724" alt="image" src="https://github.com/user-attachments/assets/4ce6d214-1123-40ee-aa39-12e767fabfef" />
+
 
 
 The total downward load acting on each longitudinal truss, including member self-weight, is approximately 15.803 kN.
