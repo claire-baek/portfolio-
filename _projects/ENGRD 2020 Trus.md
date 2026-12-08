@@ -3,7 +3,7 @@
 
 The objective of this project was to design a lightweight pedestrian bridge spanning a 12 m gorge in Ithaca while minimizing the total structural weight. The bridge must support a uniformly distributed pedestrian load of 30 kN while maintaining a minimum factor of safety of 2.0 and a maximum vertical deflection of 25 mm.
 
-A Warren truss configuration was selected due to its relatively simple geometry, symmetric arrangement, and efficient distribution of axial forces through triangular members.
+A Warren truss configuration was selected due to its relatively simple geometry, symmetric arrangement, and efficient distribution of axial forces. The design uses isosceles triangles instead of the traditional equilateral triangles to accommodate the selected dimensions and simplify geometric calculations.
 
 ## Design Requirements
 
@@ -22,9 +22,9 @@ A Warren truss configuration was selected due to its relatively simple geometry,
 
 The proposed bridge consists of two identical longitudinal Warren trusses spaced 2 m apart. Each truss has a span of 12 m and a height of 2.5 m, with four equally spaced panels measuring 3 m each.
 
-The bottom joints A through E are spaced 3 m apart, while the upper joints F through I are centered above each respective panel. Each diagonal member has a horizontal run of 1.5 m, a vertical rise of 2.5 m, and a length of approximately 2.9155 m.
+The bottom joints A through E are spaced 3 m apart, while the upper joints F through I are centered above each respective panel. A height of 2.5 m was selected for ease of calculation while remaining within the specified height range. This results in isosceles triangles with diagonal members measuring approximately 2.9155 m and horizontal members measuring 3 m.
 
-The triangular configuration provides rigidity while allowing members to experience purely axial forces under the idealized pin-jointed loading assumptions. The symmetry of the structure also simplifies the member-force analysis.
+The triangular configuration maintains rigidity and allows members to carry purely axial forces under the idealized pin-jointed loading assumptions. The symmetry of the structure also simplifies the member-force analysis.
 
 | Geometric Property | Value |
 |---|---|
@@ -86,7 +86,7 @@ All unknown member forces were initially assumed to act in tension. Positive res
 
 The analysis began at joint A and proceeded through joints F, B, and G. Due to the symmetry of the geometry and applied loading, corresponding members on the opposite half of the truss experience equal axial forces.
 
-<img width="1752" height="2292" alt="image" src="https://github.com/user-attachments/assets/fca804f6-9699-4575-9b49-a2247f202def" />
+<img width="1732" height="2296" alt="image" src="https://github.com/user-attachments/assets/f608cd6d-671b-4c53-9113-d3e5f6e89883" />
 
 <img width="864" height="238" alt="image" src="https://github.com/user-attachments/assets/fd8bc519-cbf0-42e8-909b-90f5b7711e2a" />
 
