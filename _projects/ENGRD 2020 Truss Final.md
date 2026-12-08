@@ -1,4 +1,8 @@
-
+---
+layout: project
+title: "ENGRD 2020 Truss Final"
+permalink: /projects/truss-final/
+---
 ## Executive Summary and Design Objectives
 
 The objective of this project was to design a lightweight pedestrian bridge spanning a 12 m gorge in Ithaca while minimizing the total structural weight. The bridge must support a uniformly distributed pedestrian load of 30 kN while maintaining a minimum factor of safety of 2.0 and a maximum vertical deflection of 25 mm.
